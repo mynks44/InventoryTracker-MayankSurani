@@ -42,4 +42,11 @@ public class InventoryTracker {
             return "IN STOCK";
         }
     }
+
+    public String alertLowStock() {
+        if (quantity < 5) {
+            return "ALERT: Low stock for " + itemName + " (Qty: " + quantity + ")";
+        }
+        return "Stock level OK for " + itemName + " (Qty: " + quantity + ")";
+    }
 }
