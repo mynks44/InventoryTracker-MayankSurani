@@ -32,4 +32,14 @@ public class InventoryTracker {
     public int getQuantity() {
         return quantity;
     }
+
+    public String checkStockLevel() {
+        if (quantity == 0) {
+            return "OUT OF STOCK";
+        } else if (quantity < 5) {
+            return "LOW STOCK";
+        } else {
+            return "IN STOCK";
+        }
+    }
 }
